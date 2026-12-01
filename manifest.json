@@ -1,0 +1,26 @@
+{
+  "name": "Findz Tools",
+  "short_name": "Findz Tools",
+  "description": "Downloader, AI, Komik, Generator Meme, Editor Foto & Utilitas Harian Gratis.",
+  "start_url": "index2.html",
+  "scope": ".",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
